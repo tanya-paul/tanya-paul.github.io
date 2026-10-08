@@ -9,19 +9,19 @@ author_profile: true
 **The Costs of Decreased Financial Statement Comparability: Evidence from Divergent Leasing Standards**  
 with Jeremy Michels and Rachel Zhang  
 *Accepted for the 2026 Review of Accounting Studies Conference*
-
+- Cited in the IASB's IFRS 16 Post=Implementation Review
 
 ---
 
 **When Credit Unions Acquire Community Banks**  
 with Laurel Mazur
-
+- Presented at the 2026 Workshop on Financial Institutions Research
 
 ---
 
 **Does the Credit Union Tax Exemption Distort Competition in Local Lending Markets?**  
 with Jennifer Blouin
-
+- Presented at the 2026 Community Banking Research Conference
 
 ---
 
@@ -41,7 +41,7 @@ with Rose Hartnett and Cassie Mongold
 
 **Opening the Black Box of CECL: Quantitative Models and Qualitative Adjustments**  
 with Brad Badertscher and Laurel Mazur
-
+- Cited in the FASB's CECL Post=Implementation Review
 
 
 ---
