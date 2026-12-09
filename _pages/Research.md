@@ -46,7 +46,7 @@ with Brad Badertscher and Laurel Mazur
 
 ---
 
-**The Calibration of Cost Claims in Accounting Standard Setting**  
+**The Information Content of Stakeholder Cost Claims in Financial Reporting Standard Setting**  
 with Cassie Mongold
 - Invited for presentation at 2027 FARS Midyear Meeting, 2027 HARC
 
