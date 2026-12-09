@@ -37,8 +37,10 @@ redirect_from:
   
 **2027**
 - HARC
+- FARS Midyear Meeting
 - Columbia University
 - The Ohio State University
+- Temple University
 
 ## Academic Services
 
