@@ -44,7 +44,7 @@ redirect_from:
 
 ## Academic Services
 
-- **Ad hoc Reviewer**: Financial Accounting & Reporting Section (FARS), American Accounting Association (AAA), Wharton-INSEAD Doctoral Conference, Review of Accounting Studies (RAST), Hawaii Accounting Research Conference (HARC), Journal of Accounting and Economics (JAE), Journal of Accounting Research (JAR)
+- **Ad hoc Reviewer**: Financial Accounting & Reporting Section (FARS), American Accounting Association (AAA), Wharton-INSEAD Doctoral Conference, Review of Accounting Studies (RAST), Hawaii Accounting Research Conference (HARC), Journal of Accounting and Economics (JAE), Journal of Accounting Research (JAR), Management Science (MS)
 - **PhD Student Dissertation Committee**: Ziqing Tian (placement: Fordham University)
 - **Recruiting Committee**: Doctoral students
 
