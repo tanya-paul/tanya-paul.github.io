@@ -16,6 +16,7 @@ with Jeremy Michels and Rachel Zhang
 **When Credit Unions Acquire Community Banks**  
 with Laurel Mazur
 - Presented at the 2026 Workshop on Financial Institutions Research Conference
+- Invited for presentation at 2027 HARC
 
 ---
 
