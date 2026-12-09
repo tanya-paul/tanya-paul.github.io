@@ -9,13 +9,13 @@ author_profile: true
 **The Costs of Decreased Financial Statement Comparability: Evidence from Divergent Leasing Standards**  
 with Jeremy Michels and Rachel Zhang  
 *Accepted for the 2026 Review of Accounting Studies Conference*
-- Cited in the IASB's IFRS 16 Post=Implementation Review
+- Cited in the IASB's IFRS 16 Post-Implementation Review
 
 ---
 
 **When Credit Unions Acquire Community Banks**  
 with Laurel Mazur
-- Presented at the 2026 Workshop on Financial Institutions Research
+- Presented at the 2026 Workshop on Financial Institutions Research Conference
 
 ---
 
@@ -41,13 +41,14 @@ with Rose Hartnett and Cassie Mongold
 
 **Opening the Black Box of CECL: Quantitative Models and Qualitative Adjustments**  
 with Brad Badertscher and Laurel Mazur
-- Cited in the FASB's CECL Post=Implementation Review
+- Cited in the FASB's CECL Post-Implementation Review
 
 
 ---
 
 **The Calibration of Cost Claims in Accounting Standard Setting**  
 with Cassie Mongold
+- Invited for presentation at 2027 FARS Midyear Meeting, 2027 HARC
 
 
 
